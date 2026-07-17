@@ -1,0 +1,65 @@
+/* We are targeting the 'body' (the whole page)*/
+body {
+    background-color: #f0f2f5; 
+    /* A light greyish blue */
+    font-family: sans-sarif;
+    /*Removes the old-school curly letters*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* This centers everything! */
+    padding-top: 50px;
+}
+
+/* We are targeting the 'h1' (my name) */
+h1 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* Style the profile picture into a neat circle */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    /* 50% turns a square into a perfect circle! */
+    object-fit: cover;
+    /* keeps the photo from looking streched */
+    margin-bottom: 20px;
+    border: 3px solid #fff; 
+    /* white border around the circle */
+}
+/* style the links container to space things out */
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    /* Puts space between each link */
+    width: 100%;
+    max-width: 300px;
+    /* Keeps the buttons from stretching too wide */
+    margin-top: 20px;
+}
+/* Make the links look like professional, tappable buttons */
+.link-btn {
+    display: inline-block;
+    text-align: center;
+    background-color: #222;
+    /* A nice dark grey buttons */
+    color: #fff;
+    /* white text */
+    padding: 12px 20px;
+    text-decoration: none;
+    /* removes the ugly underling */
+    border-radius: 8px;
+    /* rounded corners */
+    font-weight: bold;
+    margin-top: 10px;
+    transition: transform 0.2s;
+    /* Smooth animation for the hover */
+}
+/* A cool effect when you hover your mouse over the button */
+.link-btn:hover {
+    transform: scale(1.05);
+/* Makes the butoon pup out slightly */
+}

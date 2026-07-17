@@ -1,0 +1,1 @@
+This is my first project starting my journey in 2026. I'm building a Link-in-Bio p0age using HTML and CSS.
