@@ -1,1 +1,12 @@
-This is my first project starting my journey in 2026. I'm building a Link-in-Bio p0age using HTML and CSS.
+# Link-in-Bio Tool
+
+A clean, minimalist, and mobile-responsive link aggregator designed to centralize social media profiles, digital assets, and content channels. Built as my foundational project starting my Full-Stack Web Development journey in 2026.
+
+## 🚀 Features
+* Fully responsive layout optimized for mobile screens
+* Custom hover animations and interactive buttons
+* Clean, semantic HTML5 structure and modern CSS styling
+
+## 🛠️ Built With
+* HTML5
+* CSS3
