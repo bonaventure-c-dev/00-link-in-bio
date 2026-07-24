@@ -10,3 +10,14 @@ A clean, minimalist, and mobile-responsive link aggregator designed to centraliz
 ## 🛠️ Built With
 * HTML5
 * CSS3
+
+---
+
+## 🌐 View Site
+🔗 [Click here to launch the live application](https://bonaventure-c-dev.github.io/00-link-bio/)
+
+---
+
+## 📬 Author
+**Bonaventure Chidindu**  
+* Software Engineer | [GitHub Profile](https://github.com/bonaventure-c-dev)
