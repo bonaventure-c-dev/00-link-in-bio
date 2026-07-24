@@ -14,7 +14,7 @@ A clean, minimalist, and mobile-responsive link aggregator designed to centraliz
 ---
 
 ## 🌐 View Site
-🔗 [Click here to launch the live application](https://bonaventure-c-dev.github.io/00-link-bio/)
+🔗 [Click here to launch the live application](https://bonaventure-c-dev.github.io/00-link-in-bio/)
 
 ---
 
